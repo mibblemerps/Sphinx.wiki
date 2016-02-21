@@ -4,7 +4,7 @@ Sphinx uses a patch to the Realms jar to allow requests to be rerouted to the Sp
 
 > **Note:** Only the latest version of Minecraft is officially supported.
 
-## Step 1: Download the Patch.
+### Step 1: Download the Patch.
 
 Patch downloads are available [right here](https://github.com/mitchfizz05/Sphinx/tree/master/realmsPatch). You'll most likely want the latest patch, as that's what Sphinx would support.
 
@@ -12,13 +12,13 @@ Obviously if you're installing the Sphinx patch, you'll need a Sphinx server.
 
 Download both the .sha file and the .jar file.
 
-## Step 2: Install the Patch.
+### Step 2: Install the Patch.
 
 Navigate to your `.minecraft` directory, go to `libraries/com/mojang/realms`. Open the folder which matches the patch you downloaded and drop the files in there. The .sha file is used to fool Minecraft into not replacing the file.
 
 If there is a version in the folder higher than the patch version, the latest version of Minecraft may not be supported by Sphinx at this time.
 
-## Done.
+### Done.
 
 Congratulations. If everything went well, Minecraft should connect up with Sphinx.
 
