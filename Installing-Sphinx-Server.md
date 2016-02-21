@@ -21,4 +21,6 @@ Sphinx is capable of running with the PHP integrated server.
 
 Simply run `php -S 127.0.0.1:80 handler.php` in the Sphinx directory to start the server.
 
+You can of course also run Sphinx in a proper Apache server, though nginx is untested and may not work out the box.
+
 > **Note:** If the webserver is not working, ensure something is not using the port. Skype can block up port 80, in which case, close Skype, or go to *Skype Options > Advanced > Connection* and disable "*Use port 80 and 443 for incoming connections*".
