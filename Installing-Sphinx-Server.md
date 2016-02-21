@@ -2,10 +2,6 @@
 
 Currently, there is no simple installer for Sphinx, as it is not ready for production use.
 
----
-
-## Sphinx Server Installation
-
 ### Step 1: Clone the repository.
 
 Simply run:
