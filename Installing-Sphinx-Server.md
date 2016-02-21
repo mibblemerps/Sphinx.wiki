@@ -15,7 +15,15 @@ With Composer installed, run `composer install` in the Sphinx directory. This wi
 
 > **Note:** If you ever get weird class not found errors, try running `composer dumpautoload`.
 
-### Step 3: Running Sphinx
+### Step 3: Setting up the Database
+
+In the Sphinx root directory, copy the `.env.example` file and call it `.env`. On Windows, this will require use of the command line. Feel free to open the file and modify any settings you feel relevant.
+
+If you are using SQLite, you'll need to create a blank file under `storage/app/database.sqlite`.
+
+Then run `php artisan migrate` to run the database migrations and initialise the database.
+
+### Step 4: Running Sphinx
 
 Sphinx is capable of running with the PHP integrated server.
 
