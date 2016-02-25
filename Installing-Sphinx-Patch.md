@@ -1,5 +1,7 @@
 # Installing the Sphinx Client Patch
 
+> **Important:** The process for installing the client patch has changed, therefore this page is out of date. It will be updated soon™.
+
 Sphinx uses a patch to the Realms jar to allow requests to be rerouted to the Sphinx server. Technically you can run Sphinx without the patch, but it requires redirecting `mcoapi.minecraft.net` to the Sphinx server, and installing an SSL certificate that must be installed into the Java trust store. A lot of effort, believe me.
 
 > **Note:** Only the latest version of Minecraft is officially supported.
