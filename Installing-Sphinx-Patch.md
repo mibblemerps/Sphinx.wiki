@@ -1,26 +1,52 @@
 # Installing the Sphinx Client Patch
 
-> **Important:** The process for installing the client patch has changed, therefore this page is out of date. It will be updated soon™.
-
 Sphinx uses a patch to the Realms jar to allow requests to be rerouted to the Sphinx server. Technically you can run Sphinx without the patch, but it requires redirecting `mcoapi.minecraft.net` to the Sphinx server, and installing an SSL certificate that must be installed into the Java trust store. A lot of effort, believe me.
 
 > **Note:** Only the latest version of Minecraft is officially supported.
 
-### Step 1: Download the Patch.
+---
 
-Patch downloads are available [right here](https://github.com/mitchfizz05/Sphinx/tree/master/realmsPatch). You'll most likely want the latest patch, as that's what Sphinx would support.
+## Method 1 - Installer
 
-Obviously if you're installing the Sphinx patch, you'll need a Sphinx server.
+The installer is the easiest way to go and will work in most cases. At this time only an installer for Windows exists, though a Linux installer is planned.
 
-Download both the .sha file and the .jar file.
+### Step 1: Download and Run the Installer
 
-### Step 2: Install the Patch.
+Go to the [installer downloads page](https://github.com/mitchfizz05/Sphinx/tree/master/Sphinx-Patch/Installer), find the version that fits with your Minecraft version, and download the .bat file.
 
-Navigate to your `.minecraft` directory, go to `libraries/com/mojang/realms`. Open the folder which matches the patch you downloaded and drop the files in there. The .sha file is used to fool Minecraft into not replacing the file.
+Run the installer. It should download the Sphinx version file and install it. If the installer fails, you might need to try method 2, and perhaps leave a [bug report](https://github.com/mitchfizz05/Sphinx/issues/new).
 
-If there is a version in the folder higher than the patch version, the latest version of Minecraft may not be supported by Sphinx at this time.
+### Step 2: Create a Profile
 
-### Done.
+Start up your Minecraft launcher and select any profile you wish to use the Sphinx patch. You can also create a new one specifically for Sphinx if you wish.
+
+Under version selection, select "release 1.8.9-Sphinx". Start your game and you should have the client patch installed.
+
+---
+
+## Method 2 - Manually.
+
+If you don't use Windows or the installer didn't work for you, follow these steps...
+
+## Step 1: Download the Sphinx JSON file.
+
+Head over to [this page](https://github.com/mitchfizz05/Sphinx/tree/master/Sphinx-Patch/patches) and download the json file corresponding to your Minecraft version. If your Minecraft version is not listed, we probably don't support that version yet.
+
+## Step 2: Setup the version directory.
+
+Head to your Minecraft directory (on Windows it's `%appdata%\.minecraft`), and navigate to the `versions` directory. Make a copy of the directory named after the version of Minecraft the Sphinx json file is for. Call the new directory *<minecraft version>-Sphinx*, example: `1.8.9-Sphinx`.
+
+Then go into the directory and rename the `.jar` file to *<minecraft version>-Sphinx.jar*.
+
+Finally, place the Sphinx json file in the directory.
+
+## Step 3: Create a profile.
+
+*Refer to Step 2 of using the installer.*
+
+---
+
+## Done.
 
 Congratulations. If everything went well, Minecraft should connect up with Sphinx.
 
