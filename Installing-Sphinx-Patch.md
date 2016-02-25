@@ -34,9 +34,9 @@ Head over to [this page](https://github.com/mitchfizz05/Sphinx/tree/master/Sphin
 
 ## Step 2: Setup the version directory.
 
-Head to your Minecraft directory (on Windows it's `%appdata%\.minecraft`), and navigate to the `versions` directory. Make a copy of the directory named after the version of Minecraft the Sphinx json file is for. Call the new directory *<minecraft version>-Sphinx*, example: `1.8.9-Sphinx`.
+Head to your Minecraft directory (on Windows it's `%appdata%\.minecraft`), and navigate to the `versions` directory. Make a copy of the directory named after the version of Minecraft the Sphinx json file is for. Call the new directory *\<minecraft version\>-Sphinx*, example: `1.8.9-Sphinx`.
 
-Then go into the directory and rename the `.jar` file to *<minecraft version>-Sphinx.jar*.
+Then go into the directory and rename the `.jar` file to *\<minecraft version\>-Sphinx.jar*.
 
 Finally, place the Sphinx json file in the directory.
 
