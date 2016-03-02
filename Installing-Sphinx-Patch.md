@@ -50,6 +50,8 @@ Finally, place the Sphinx json file in the directory.
 
 Congratulations. If everything went well, Minecraft should connect up with Sphinx.
 
-To connect with your local Sphinx Server, press the following key combination on the Realms screen: `9 8 7 4 5 6`. This will enter local mode, and the text "LOCAL" should appear over the Minecraft Realms logo. Then exit the Realms screen and reopen it, you are now connected to your local Sphinx server.
+To connect with your local Sphinx Server, press the following key combination on the Realms screen: `9 8 7 4 5 6`. This will enter local mode, and the text "LOCAL" should appear over the Minecraft Realms logo. Then exit the Realms screen and reopen it, you are now connected to your local Sphinx server. Pressing key combination again will switch back to the production Sphinx server.
+
+Pressing `9 8 7 1 2 3` will enter STAGE mode, which in the patch points to the official Mojang Realms server.
 
 If it's not working, feel free to [leave an issue](https://github.com/mitchfizz05/Sphinx/issues/new). When making issues, be sure to provide as much information as possible.
