@@ -25,9 +25,9 @@ Then run `php artisan migrate` to run the database migrations and initialise the
 
 ### Step 4: Running Sphinx
 
-Sphinx is capable of running with the PHP integrated server.
+Sphinx can be run with the Laravel integrated server. The stock integrated PHP server is no longer supported.
 
-Simply run `php -S 127.0.0.1:8080 handler.php` in the Sphinx directory to start the server.
+Simply run `php artisan serve --host 127.0.0.1 --port 8080` in the Sphinx directory to start the server.
 
 You can of course also run Sphinx in a proper Apache or nginx server.
 
