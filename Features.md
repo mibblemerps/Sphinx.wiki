@@ -16,8 +16,8 @@ Eventually, we're aiming to have Sphinx support everything Minecraft Realms does
 * [ ] World switching.
 * [ ] Minigames.
 * [ ] World backups and world download.
-* [ ] Realms creation via web panel (with authentication).
-* [ ] Realms statistics and status via web panel (possibly also with authentication).
+* [x] Realms creation via web panel (with authentication).
+* [x] Realms statistics and status via web panel (also with authentication).
 
 ### Sphinx Node
 * [x] Can fetch server data from Sphinx Server.
