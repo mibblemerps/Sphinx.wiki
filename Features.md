@@ -18,6 +18,8 @@ Eventually, we're aiming to have Sphinx support everything Minecraft Realms does
 * [ ] World switching.
 * [ ] Minigames.
 * [ ] World backups and world download.
+* [ ] Trials.
+* [ ] Subscriptions (basically just a Realm that expires, selling Realms is a grey area under the [Mojang EULA](https://account.mojang.com/terms))
 
 ### Sphinx Node
 * [x] Can fetch server data from Sphinx Server.
