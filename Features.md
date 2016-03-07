@@ -12,12 +12,12 @@ Eventually, we're aiming to have Sphinx support everything Minecraft Realms does
 * [x] Connect to Realms.
 * [x] Op/deop players.
 * [x] Can view Realm subscription page.
+* [x] Realms creation via web panel (with authentication).
+* [x] Realms statistics and status via web panel (also with authentication).
 * [ ] World options (changing Realm name and description).
 * [ ] World switching.
 * [ ] Minigames.
 * [ ] World backups and world download.
-* [x] Realms creation via web panel (with authentication).
-* [x] Realms statistics and status via web panel (also with authentication).
 
 ### Sphinx Node
 * [x] Can fetch server data from Sphinx Server.
@@ -33,5 +33,4 @@ Eventually, we're aiming to have Sphinx support everything Minecraft Realms does
 * [x] Create Linux Installer _(experimental)_!
 * [ ] Allow connecting to whatever Realms server the user wants with a prompt box.
 * [ ] Save the selected Realms server so it doesn't need to be asked for each run.
-
 
