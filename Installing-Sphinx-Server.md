@@ -33,6 +33,8 @@ You can of course also run Sphinx in a proper Apache or nginx server.
 
 ### Done.
 
-Congratulations, Sphinx should be running. To test, try accessing `http://localost/mco/available`, you should see `true`, with nothing else.
+Congratulations, Sphinx should be running. To test, try accessing `http://localost:8080`, you should be redirected to the Sphinx Dashboard login page.
+
+The default username is `admin` and password is `password`.
 
 Perhaps now you should go install the [[client patch|Installing-Sphinx-Patch]].
