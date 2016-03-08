@@ -14,7 +14,7 @@ The installer is the easiest way to go and will work in most cases. An installer
 
 On Linux, simply enter into a command line...
 
-`curl https://raw.githubusercontent.com/mitchfizz05/Sphinx/master/Sphinx-Patch/Installer/1.9/Linux/install.sh | bash`, which will download an install the patch all in one go.
+`curl https://raw.githubusercontent.com/mitchfizz05/Sphinx/master/Sphinx-Patch/Installer/1.9/Linux/install.sh | bash`, which will download and install the patch all in one go.
 
 Go to the [installer downloads page](https://github.com/mitchfizz05/Sphinx/tree/master/Sphinx-Patch/Installer), find the version that fits with your Minecraft version, and download the .bat file.
 
