@@ -8,9 +8,13 @@ Sphinx uses a patch to the Realms jar to allow requests to be rerouted to the Sp
 
 ## Method 1 - Installer
 
-The installer is the easiest way to go and will work in most cases. At this time only an installer for Windows exists, though a Linux installer is planned.
+The installer is the easiest way to go and will work in most cases. An installer does exist for both Windows and Linux, though the Linux installer is somewhat buggy and may or may not work.
 
 ### Step 1: Download and Run the Installer
+
+On Linux, simply enter into a command line...
+
+`curl https://raw.githubusercontent.com/mitchfizz05/Sphinx/master/Sphinx-Patch/Installer/1.9/Linux/install.sh | bash`, which will download an install the patch all in one go.
 
 Go to the [installer downloads page](https://github.com/mitchfizz05/Sphinx/tree/master/Sphinx-Patch/Installer), find the version that fits with your Minecraft version, and download the .bat file.
 
