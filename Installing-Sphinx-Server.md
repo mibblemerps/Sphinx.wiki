@@ -19,7 +19,7 @@ With Composer installed, run `composer install` in the Sphinx directory. This wi
 
 In the Sphinx root directory, copy the `.env.example` file and call it `.env`. On Windows, this will require use of the command line. Feel free to open the file and modify any settings you feel relevant.
 
-If you are using SQLite, you'll need to create a blank file under `storage/app/database.sqlite`.
+If you are using SQLite, **you'll need to create a blank file** under `storage/app/database.sqlite`. If you do not you'll get an error!
 
 Then run `php artisan migrate` to run the database migrations and initialise the database.
 
