@@ -20,7 +20,7 @@ Run the installer. It should download the Sphinx version file and install it. If
 
 Start up your Minecraft launcher and select any profile you wish to use the Sphinx patch. You can also create a new one specifically for Sphinx if you wish.
 
-Under version selection, select "release 1.8.9-Sphinx". Start your game and you should have the client patch installed.
+Under version selection, select "release 1.9-Sphinx". Start your game and you should have the client patch installed.
 
 ---
 
@@ -34,7 +34,7 @@ Head over to [this page](https://github.com/mitchfizz05/Sphinx/tree/master/Sphin
 
 ## Step 2: Setup the version directory.
 
-Head to your Minecraft directory (on Windows it's `%appdata%\.minecraft`), and navigate to the `versions` directory. Make a copy of the directory named after the version of Minecraft the Sphinx json file is for. Call the new directory *\<minecraft version\>-Sphinx*, example: `1.8.9-Sphinx`.
+Head to your Minecraft directory (on Windows it's `%appdata%\.minecraft`), and navigate to the `versions` directory. Make a copy of the directory named after the version of Minecraft the Sphinx json file is for. Call the new directory *\<minecraft version\>-Sphinx*, example: `1.9-Sphinx`.
 
 Then go into the directory and rename the `.jar` file to *\<minecraft version\>-Sphinx.jar*.
 
