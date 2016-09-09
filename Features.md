@@ -14,7 +14,7 @@ Eventually, we're aiming to have Sphinx support everything Minecraft Realms does
 * [x] Can view Realm subscription page.
 * [x] Realms creation via web panel (with authentication).
 * [x] Realms statistics and status via web panel (also with authentication).
-* [ ] World options (changing Realm name and description).
+* [x] World options (changing Realm name and description).
 * [ ] World switching.
 * [ ] Minigames.
 * [ ] World backups and world download.
