@@ -33,6 +33,6 @@ Eventually, we're aiming to have Sphinx support everything Minecraft Realms does
 * [x] Redirects Realm requests to `http://sphinx.mitchfizz05.net/` (without SSL).
 * [x] Create Windows Installer.
 * [x] Create Linux Installer _(experimental)_!
-* [ ] Allow connecting to whatever Realms server the user wants with a prompt box.
+* [x] Allow connecting to whatever Realms server the user wants with a prompt box.
 * [ ] Save the selected Realms server so it doesn't need to be asked for each run.
 
